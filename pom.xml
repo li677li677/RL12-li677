@@ -70,7 +70,7 @@
         <kotlin.version>2.2.21</kotlin.version>
         <scala.version>3.3.1</scala.version>
         <assertj-core.version>3.27.4</assertj-core.version>
-        <scribe.version>2.5.3</scribe.version>
+        <scribe.version>8.3.3</scribe.version>
         <guava.version>33.2.1-jre</guava.version>
         <dokka.version>2.1.0</dokka.version>
 
