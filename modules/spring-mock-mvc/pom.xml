@@ -28,7 +28,7 @@
     <url>https://rest-assured.io/</url>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <spring.version>5.3.39</spring.version>
+        <spring.version>7.0.7</spring.version>
         <spring.security.version>5.8.16</spring.security.version>
         <java.version>17</java.version>
     </properties>
